@@ -1,0 +1,35 @@
+[0.589s] Invoking command in '/home/josh/ros2_ws/src/Berkeley_Humanoid_Lite': PYTHONPATH=/home/josh/ros2_ws/build/Berkeley_Humanoid_Lite/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/josh/ros2_ws/install/Berkeley_Humanoid_Lite/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/Berkeley_Humanoid_Lite build --build-base /home/josh/ros2_ws/build/Berkeley_Humanoid_Lite/build install --record /home/josh/ros2_ws/build/Berkeley_Humanoid_Lite/install.log --single-version-externally-managed install_data
+[0.776s] running egg_info
+[0.789s] writing ../../build/Berkeley_Humanoid_Lite/Berkeley_Humanoid_Lite.egg-info/PKG-INFO
+[0.789s] writing dependency_links to ../../build/Berkeley_Humanoid_Lite/Berkeley_Humanoid_Lite.egg-info/dependency_links.txt
+[0.789s] writing entry points to ../../build/Berkeley_Humanoid_Lite/Berkeley_Humanoid_Lite.egg-info/entry_points.txt
+[0.789s] writing requirements to ../../build/Berkeley_Humanoid_Lite/Berkeley_Humanoid_Lite.egg-info/requires.txt
+[0.789s] writing top-level names to ../../build/Berkeley_Humanoid_Lite/Berkeley_Humanoid_Lite.egg-info/top_level.txt
+[0.843s] listing git files failed - pretending there aren't any
+[0.922s] reading manifest file '../../build/Berkeley_Humanoid_Lite/Berkeley_Humanoid_Lite.egg-info/SOURCES.txt'
+[0.923s] writing manifest file '../../build/Berkeley_Humanoid_Lite/Berkeley_Humanoid_Lite.egg-info/SOURCES.txt'
+[0.923s] running build
+[0.923s] running build_py
+[0.923s] copying Berkeley_Humanoid_Lite/Robot_operatior_ros3.py -> /home/josh/ros2_ws/build/Berkeley_Humanoid_Lite/build/lib/Berkeley_Humanoid_Lite
+[0.923s] copying Berkeley_Humanoid_Lite/__init__.py -> /home/josh/ros2_ws/build/Berkeley_Humanoid_Lite/build/lib/Berkeley_Humanoid_Lite
+[0.923s] copying Berkeley_Humanoid_Lite/Gripper.py -> /home/josh/ros2_ws/build/Berkeley_Humanoid_Lite/build/lib/Berkeley_Humanoid_Lite
+[0.923s] copying Berkeley_Humanoid_Lite/Robot_operatior_ros.py -> /home/josh/ros2_ws/build/Berkeley_Humanoid_Lite/build/lib/Berkeley_Humanoid_Lite
+[0.923s] copying recoil/__init__.py -> /home/josh/ros2_ws/build/Berkeley_Humanoid_Lite/build/lib/recoil
+[0.924s] copying recoil/util.py -> /home/josh/ros2_ws/build/Berkeley_Humanoid_Lite/build/lib/recoil
+[0.924s] copying recoil/fixed16.py -> /home/josh/ros2_ws/build/Berkeley_Humanoid_Lite/build/lib/recoil
+[0.924s] copying recoil/can.py -> /home/josh/ros2_ws/build/Berkeley_Humanoid_Lite/build/lib/recoil
+[0.924s] copying recoil/core.py -> /home/josh/ros2_ws/build/Berkeley_Humanoid_Lite/build/lib/recoil
+[0.924s] running install
+[0.928s] running install_lib
+[0.942s] copying /home/josh/ros2_ws/build/Berkeley_Humanoid_Lite/build/lib/Berkeley_Humanoid_Lite/Robot_operatior_ros.py -> /home/josh/ros2_ws/install/Berkeley_Humanoid_Lite/lib/python3.10/site-packages/Berkeley_Humanoid_Lite
+[0.942s] byte-compiling /home/josh/ros2_ws/install/Berkeley_Humanoid_Lite/lib/python3.10/site-packages/Berkeley_Humanoid_Lite/Robot_operatior_ros.py to Robot_operatior_ros.cpython-310.pyc
+[0.944s] running install_data
+[0.944s] copying resource/Berkeley_Humanoid_Lite -> /home/josh/ros2_ws/install/Berkeley_Humanoid_Lite/share/ament_index/resource_index/packages
+[0.944s] copying package.xml -> /home/josh/ros2_ws/install/Berkeley_Humanoid_Lite/share/Berkeley_Humanoid_Lite
+[0.944s] running install_egg_info
+[0.958s] removing '/home/josh/ros2_ws/install/Berkeley_Humanoid_Lite/lib/python3.10/site-packages/Berkeley_Humanoid_Lite-0.0.0-py3.10.egg-info' (and everything under it)
+[0.958s] Copying ../../build/Berkeley_Humanoid_Lite/Berkeley_Humanoid_Lite.egg-info to /home/josh/ros2_ws/install/Berkeley_Humanoid_Lite/lib/python3.10/site-packages/Berkeley_Humanoid_Lite-0.0.0-py3.10.egg-info
+[0.959s] running install_scripts
+[1.078s] Installing Robot_Operator script to /home/josh/ros2_ws/install/Berkeley_Humanoid_Lite/lib/Berkeley_Humanoid_Lite
+[1.078s] writing list of installed files to '/home/josh/ros2_ws/build/Berkeley_Humanoid_Lite/install.log'
+[1.092s] Invoked command in '/home/josh/ros2_ws/src/Berkeley_Humanoid_Lite' returned '0': PYTHONPATH=/home/josh/ros2_ws/build/Berkeley_Humanoid_Lite/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/josh/ros2_ws/install/Berkeley_Humanoid_Lite/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/Berkeley_Humanoid_Lite build --build-base /home/josh/ros2_ws/build/Berkeley_Humanoid_Lite/build install --record /home/josh/ros2_ws/build/Berkeley_Humanoid_Lite/install.log --single-version-externally-managed install_data

@@ -1,0 +1,6 @@
+source;share/Berkeley_Humanoid_Lite/hook/pythonpath.ps1
+source;share/Berkeley_Humanoid_Lite/hook/pythonpath.dsv
+source;share/Berkeley_Humanoid_Lite/hook/pythonpath.sh
+source;share/Berkeley_Humanoid_Lite/hook/ament_prefix_path.ps1
+source;share/Berkeley_Humanoid_Lite/hook/ament_prefix_path.dsv
+source;share/Berkeley_Humanoid_Lite/hook/ament_prefix_path.sh

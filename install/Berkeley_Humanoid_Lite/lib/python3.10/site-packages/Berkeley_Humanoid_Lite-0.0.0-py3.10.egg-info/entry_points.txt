@@ -1,0 +1,2 @@
+[console_scripts]
+Robot_Operator = Berkeley_Humanoid_Lite.Robot_operatior_ros:main

@@ -1,0 +1,30 @@
+running egg_info
+writing ../../build/Berkeley_Humanoid_Lite/Berkeley_Humanoid_Lite.egg-info/PKG-INFO
+writing dependency_links to ../../build/Berkeley_Humanoid_Lite/Berkeley_Humanoid_Lite.egg-info/dependency_links.txt
+writing entry points to ../../build/Berkeley_Humanoid_Lite/Berkeley_Humanoid_Lite.egg-info/entry_points.txt
+writing requirements to ../../build/Berkeley_Humanoid_Lite/Berkeley_Humanoid_Lite.egg-info/requires.txt
+writing top-level names to ../../build/Berkeley_Humanoid_Lite/Berkeley_Humanoid_Lite.egg-info/top_level.txt
+listing git files failed - pretending there aren't any
+reading manifest file '../../build/Berkeley_Humanoid_Lite/Berkeley_Humanoid_Lite.egg-info/SOURCES.txt'
+writing manifest file '../../build/Berkeley_Humanoid_Lite/Berkeley_Humanoid_Lite.egg-info/SOURCES.txt'
+running build
+running build_py
+copying Berkeley_Humanoid_Lite/__init__.py -> /home/josh/ros2_ws/build/Berkeley_Humanoid_Lite/build/lib/Berkeley_Humanoid_Lite
+copying Berkeley_Humanoid_Lite/Gripper.py -> /home/josh/ros2_ws/build/Berkeley_Humanoid_Lite/build/lib/Berkeley_Humanoid_Lite
+copying Berkeley_Humanoid_Lite/Robot_operatior_ros.py -> /home/josh/ros2_ws/build/Berkeley_Humanoid_Lite/build/lib/Berkeley_Humanoid_Lite
+copying recoil/__init__.py -> /home/josh/ros2_ws/build/Berkeley_Humanoid_Lite/build/lib/recoil
+copying recoil/util.py -> /home/josh/ros2_ws/build/Berkeley_Humanoid_Lite/build/lib/recoil
+copying recoil/fixed16.py -> /home/josh/ros2_ws/build/Berkeley_Humanoid_Lite/build/lib/recoil
+copying recoil/can.py -> /home/josh/ros2_ws/build/Berkeley_Humanoid_Lite/build/lib/recoil
+copying recoil/core.py -> /home/josh/ros2_ws/build/Berkeley_Humanoid_Lite/build/lib/recoil
+running install
+running install_lib
+running install_data
+copying resource/Berkeley_Humanoid_Lite -> /home/josh/ros2_ws/install/Berkeley_Humanoid_Lite/share/ament_index/resource_index/packages
+copying package.xml -> /home/josh/ros2_ws/install/Berkeley_Humanoid_Lite/share/Berkeley_Humanoid_Lite
+running install_egg_info
+removing '/home/josh/ros2_ws/install/Berkeley_Humanoid_Lite/lib/python3.10/site-packages/Berkeley_Humanoid_Lite-0.0.0-py3.10.egg-info' (and everything under it)
+Copying ../../build/Berkeley_Humanoid_Lite/Berkeley_Humanoid_Lite.egg-info to /home/josh/ros2_ws/install/Berkeley_Humanoid_Lite/lib/python3.10/site-packages/Berkeley_Humanoid_Lite-0.0.0-py3.10.egg-info
+running install_scripts
+Installing Robot_Operator script to /home/josh/ros2_ws/install/Berkeley_Humanoid_Lite/lib/Berkeley_Humanoid_Lite
+writing list of installed files to '/home/josh/ros2_ws/build/Berkeley_Humanoid_Lite/install.log'
